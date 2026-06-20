@@ -1,0 +1,19 @@
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.bat text eol=crlf
+
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.mp4 binary
+*.mkv binary
+*.mov binary
+*.webm binary
+*.avi binary
+*.mp3 binary
+*.wav binary
+*.flac binary

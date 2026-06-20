@@ -1,0 +1,64 @@
+# simple_video_editor public release hygiene
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local env files
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local smoke tests and generated media
+smoke_tmp/
+outputs/
+output/
+exports/
+tmp/
+temp/
+logs/
+*.log
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+*.m4v
+*.wmv
+*.mpeg
+*.mpg
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.wma
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
